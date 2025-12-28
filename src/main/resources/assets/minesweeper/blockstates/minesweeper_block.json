@@ -1,0 +1,48 @@
+{
+  "multipart": [
+    {
+      "when": { "revealed": "false" },
+      "apply": { "model": "minecraft:block/stone" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "true" },
+      "apply": { "model": "minecraft:block/tnt" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "0" },
+      "apply": { "model": "minecraft:block/light_gray_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "1" },
+      "apply": { "model": "minecraft:block/blue_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "2" },
+      "apply": { "model": "minecraft:block/lime_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "3" },
+      "apply": { "model": "minecraft:block/red_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "4" },
+      "apply": { "model": "minecraft:block/purple_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "5" },
+      "apply": { "model": "minecraft:block/orange_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "6" },
+      "apply": { "model": "minecraft:block/cyan_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "7" },
+      "apply": { "model": "minecraft:block/black_concrete" }
+    },
+    {
+      "when": { "revealed": "true", "mine": "false", "neighbors": "8" },
+      "apply": { "model": "minecraft:block/gray_concrete" }
+    }
+  ]
+}
